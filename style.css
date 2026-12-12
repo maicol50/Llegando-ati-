@@ -257,6 +257,15 @@ body[data-chapter="3"] .field-sun { background: #f5b879; }
 body[data-chapter="4"] { background: radial-gradient(ellipse at 50% 8%, #fff9ed, transparent 38rem), linear-gradient(140deg, #f5e9d8, #eee4e0 55%, #e2e8de); }
 body[data-chapter="4"] .panel-art, body[data-chapter="4"] .playfield { background: linear-gradient(150deg, #ead9d7 0 42%, #f2e6d9 43% 66%, #cbd9c5 67%); }
 body[data-chapter="4"] .field-sun { background: #ffe6bc; }
+body[data-chapter="5"] { background: radial-gradient(ellipse at 14% 10%, #fff8f2, transparent 38rem), linear-gradient(140deg, #fdf1ee, #f3e4e6 55%, #e9e0e4); }
+body[data-chapter="5"] .panel-art, body[data-chapter="5"] .playfield { background: linear-gradient(150deg, #f2d4d8 0 42%, #f6e6de 43% 66%, #b9c7b1 67%); }
+body[data-chapter="5"] .field-sun { background: #ffd2b0; }
+body[data-chapter="6"] { background: radial-gradient(ellipse at 80% 8%, #fffbea, transparent 36rem), linear-gradient(140deg, #f6f0de, #ebe6d6 55%, #e0e4d6); }
+body[data-chapter="6"] .panel-art, body[data-chapter="6"] .playfield { background: linear-gradient(150deg, #f1e3bd 0 42%, #efe9d9 43% 66%, #a9bba6 67%); }
+body[data-chapter="6"] .field-sun { background: #ffe29a; }
+body[data-chapter="7"] { background: radial-gradient(ellipse at 50% 6%, #fff6f0, transparent 40rem), linear-gradient(140deg, #fbeee6, #f1e0dc 55%, #e4dbd8); }
+body[data-chapter="7"] .panel-art, body[data-chapter="7"] .playfield { background: linear-gradient(150deg, #f4cfc3 0 42%, #f7e5d4 43% 66%, #a8bd9f 67%); }
+body[data-chapter="7"] .field-sun { background: #ffbf8a; }
 
 @media (max-width: 700px) {
   .field-clue { left: 39%; width: 58px; min-height: 56px; bottom: 11%; }
@@ -264,3 +273,18 @@ body[data-chapter="4"] .field-sun { background: #ffe6bc; }
   .voice-action { min-height: 38px; padding-inline: 9px; }
   .voice-status { flex-basis: 100%; text-align: right; }
 }
+body[data-chapter="8"] { background: radial-gradient(ellipse at 10% 12%, #fff9f9, transparent 38rem), linear-gradient(140deg, #fff6f5, #f8e6e9 55%, #f5e3db); }
+body[data-chapter="8"] .panel-art, body[data-chapter="8"] .playfield { background: linear-gradient(150deg, #f4dce2 0 42%, #f7e7d8 43% 66%, #cfddc5 67%); }
+body[data-chapter="8"] .field-sun { background: #ffe0b5; }
+body[data-chapter="9"] { background: radial-gradient(ellipse at 80% 10%, #fffdf0, transparent 35rem), linear-gradient(140deg, #f5f4e9, #e9eee5 55%, #e6ebdf); }
+body[data-chapter="9"] .panel-art, body[data-chapter="9"] .playfield { background: linear-gradient(150deg, #f7efcf 0 42%, #edf1e9 43% 66%, #bacbb7 67%); }
+body[data-chapter="9"] .field-sun { background: #fff0ae; }
+body[data-chapter="10"] { background: radial-gradient(ellipse at 12% 10%, #fff7eb, transparent 38rem), linear-gradient(140deg, #fff4e8, #f2e7db 55%, #e8dccb); }
+body[data-chapter="10"] .panel-art, body[data-chapter="10"] .playfield { background: linear-gradient(150deg, #f5d6c6 0 42%, #f7e9d8 43% 66%, #aebd9d 67%); }
+body[data-chapter="10"] .field-sun { background: #ffc98f; }
+body[data-chapter="11"] { background: radial-gradient(ellipse at 78% 12%, #fff4e7, transparent 38rem), linear-gradient(140deg, #fbebd9, #eddbd1 55%, #e4d7d0); }
+body[data-chapter="11"] .panel-art, body[data-chapter="11"] .playfield { background: linear-gradient(150deg, #efc8b0 0 42%, #f5dfca 43% 66%, #9ead96 67%); }
+body[data-chapter="11"] .field-sun { background: #f5b879; }
+body[data-chapter="12"] { background: radial-gradient(ellipse at 50% 8%, #fff9ed, transparent 38rem), linear-gradient(140deg, #f5e9d8, #eee4e0 55%, #e2e8de); }
+body[data-chapter="12"] .panel-art, body[data-chapter="12"] .playfield { background: linear-gradient(150deg, #ead9d7 0 42%, #f2e6d9 43% 66%, #cbd9c5 67%); }
+body[data-chapter="12"] .field-sun { background: #ffe6bc; }

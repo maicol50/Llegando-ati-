@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f6edf0">
-  <meta name="description" content="Acompaña a Sawako en cinco capítulos interactivos de amistad, sinceridad y nuevos comienzos.">
+  <meta name="description" content="Acompaña a Sawako en trece capítulos interactivos de amistad, sinceridad y nuevos comienzos.">
   <link rel="manifest" href="./manifest.json">
   <link rel="stylesheet" href="./style.css">
   <title>Kimi ni Todoke — Llegando a ti</title>
@@ -25,6 +25,14 @@
           <option value="2">3 · Entre risas: Ayane y Chizuru</option>
           <option value="3">4 · Un paso más cerca</option>
           <option value="4">5 · Llegando a ti</option>
+          <option value="5">6 · Mi nombre es Sawako</option>
+          <option value="6">7 · Repaso en la biblioteca</option>
+          <option value="7">8 · Un festival para todos</option>
+          <option value="8">9 · Un almuerzo para compartir</option>
+          <option value="9">10 · Cambio de asientos</option>
+          <option value="10">11 · Determinación</option>
+          <option value="11">12 · Un mensaje malinterpretado</option>
+          <option value="12">13 · Una tarde de verano</option>
         </select>
         <button id="sound-toggle" class="icon-button" type="button" aria-pressed="false" aria-label="Activar narración por voz">
           <span id="sound-icon" aria-hidden="true">◖))</span>
@@ -40,9 +48,9 @@
 
     <section id="home-screen" class="screen home-screen" aria-labelledby="main-title">
       <div class="home-copy">
-        <p id="home-eyebrow" class="eyebrow">KIMI NI TODOKE · CAPÍTULO 1 DE 5</p>
+        <p id="home-eyebrow" class="eyebrow">KIMI NI TODOKE · CAPÍTULO 1 DE 13</p>
         <h1 id="main-title">Un saludo<br><em>bajo los</em><br>cerezos.</h1>
-        <p class="intro-copy">Cinco capítulos sobre una voz que encuentra el valor para llegar a los demás. Lee cada viñeta, recorre escenas con controles táctiles o teclado y elige siempre con sinceridad.</p>
+        <p class="intro-copy">Trece capítulos sobre una voz que encuentra el valor para llegar a los demás. Lee cada viñeta, recorre escenas con controles táctiles o teclado y elige siempre con sinceridad.</p>
         <div class="character-select" role="group" aria-label="Elige tu punto de vista">
           <button class="character-choice selected" type="button" data-player="sawako" aria-pressed="true">
             <img class="mini-person" src="./assets/Sawako.webp" data-fallback="./assets/d0f72c8f6cbc3c3fe3e52829d3856469.webp" alt="">
@@ -68,7 +76,7 @@
           <img class="cover-character" src="./assets/Sawako.webp" data-fallback="./assets/d0f72c8f6cbc3c3fe3e52829d3856469.webp" alt="Sawako Kuronuma">
           <img class="cover-character" src="./assets/images.jpg" data-fallback="./assets/ce2746afefa289210a09a4412149d437.webp" alt="Shota Kazehaya">
         </div>
-        <span id="cover-caption" class="cover-caption">Cinco capítulos<br>para llegar a ti</span>
+        <span id="cover-caption" class="cover-caption">Trece capítulos<br>para llegar a ti</span>
       </div>
     </section>
 
@@ -104,7 +112,7 @@
     <section id="game-screen" class="screen game-screen hidden" aria-labelledby="game-title">
       <div class="game-heading">
         <div><p id="game-eyebrow" class="eyebrow">CAPÍTULO 1 · ESCENA 1.2</p><h2 id="game-title">El camino bajo los cerezos</h2></div>
-        <div class="sincerity-meter" aria-label="Puntuación de sinceridad sobre 20">
+        <div class="sincerity-meter" aria-label="Puntuación de sinceridad">
           <span>Sinceridad</span><strong id="sincerity-value">0</strong>
           <span class="meter-track"><span id="sincerity-fill"></span></span>
         </div>

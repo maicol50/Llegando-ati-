@@ -67,6 +67,7 @@
       minigame: null
     },
     {
+      friends: true,
       title: "Entre risas: Ayane y Chizuru",
       gameTitle: "Un rato con nuevas amigas",
       background: "./assets/images.jpg",
@@ -135,6 +136,308 @@
       promptAlt: "",
       options: [],
       reply: ""
+    },
+    {
+      friends: true,
+      title: "Mi nombre es Sawako",
+      gameTitle: "Un nombre en la lista",
+      background: "./assets/images (2).jpg",
+      sign: "PASILLO<br>DEL AULA",
+      clue: "Lista",
+      storyLabel: "NOMBRE",
+      choiceTitle: "Pedir que te llamen por tu nombre",
+      clueText: "La lista de asistencia tiene un apodo escrito al margen con lápiz, medio borrado. Debajo, con letra firme, alguien corrigió: el nombre completo de Sawako. Un nombre dicho con respeto pesa más que cualquier etiqueta.",
+      panels: [
+        "Una semana después, el pasillo huele a papel recién sacado y a lluvia ligera. Sawako entra al aula con su paso medido de siempre. Hay risas al fondo; no sabe si son por ella, pero ya no baja la cabeza tan rápido como antes.",
+        "Un compañero de otra clase la llama «Sadako», el apodo que circula por el instituto desde hace tiempo. No lo dice con crueldad, sino por costumbre, y esa costumbre es justo lo que le encoge los hombros. Sawako sonríe por educación y siente que el apodo le queda frío y ajeno.",
+        "Chizuru lo oye desde la puerta y se pone de pie con tanto ímpetu que casi tira su silla. Dice el nombre de Sawako, completo y en voz alta, como quien presenta a una amiga importante. Ayane añade que a ellas también les gusta más así, y deja que el silencio haga el resto.",
+        "Kazehaya se une sin hacer una escena. Pronuncia el nombre con la naturalidad de siempre y le pide al compañero que lo intente. Nadie se burla; el chico lo repite despacio, algo avergonzado, y descubre que el nombre real suena mucho mejor que el apodo.",
+        "Sawako respira. No fue un gran discurso ni una victoria, solo unas pocas sílabas dichas con cuidado. Entiende que pedir que la llamen por su nombre no es exigir demasiado: es una forma tranquila de decir quién es, sin empujar a nadie."
+      ],
+      greeting: "Ayane y Chizuru guardan sus bolsos junto a la puerta; Kazehaya revisa la lista de asistencia sin levantar la voz. El apodo todavía flota en el aire. Sawako te mira esperando ver cómo reaccionas, sin pedirte nada.",
+      prompt: "Alguien ha usado un apodo que incomoda a Sawako. ¿Cómo respondes sin avergonzar a nadie?",
+      promptAlt: "Sawako se ha quedado callada ante el apodo. ¿Cómo la apoyas sin hablar en su lugar?",
+      options: [
+        ["«Prefiero que me llamen Sawako. Me hace sentir más cerca de ustedes.»", "«Si quieres, di tú tu nombre. Yo estaré a tu lado mientras lo haces.»", 3],
+        ["«Sé que no lo dijiste con mala intención, pero preferiría otro nombre.»", "«Es fácil acostumbrarse a un apodo. ¿Probamos con su nombre de verdad?»", 3],
+        ["Sonreír y dejar pasar el tema, aunque el apodo todavía duela un poco.", "Cambiar de tema para aliviar el momento y preguntarle después cómo se siente.", 2]
+      ],
+      reply: "El compañero asiente, un poco colorado, y repite el nombre dos veces para acostumbrarse. {other} sonríe sin presionar. Chizuru aplaude demasiado fuerte y Ayane le tapa la boca entre risas; el pasillo suena distinto, más ligero.",
+      minigame: null,
+      talk: {
+        ayane: {
+          open: ["«Los apodos se pegan solos, pero los nombres se eligen», comenta Ayane, ordenando su estuche junto a la ventana.", "«{name}, el pasillo sonó distinto esta mañana, y no fue casualidad», dice Ayane, con una sonrisa serena."],
+          me: ["«Me costó pedirlo, pero se sintió bien decir cómo me gusta que me llamen.»", "«Sawako lo dijo a su manera y eso bastó. Yo solo estuve cerca por si me necesitaba.»"],
+          close: ["«Pedir respeto no es molestar», responde Ayane. «Es una forma tranquila de cuidarse».", "«Eso también es confianza», responde Ayane. «Ya no te escondes detrás de una etiqueta, y los demás lo notan»."]
+        },
+        chizuru: {
+          open: ["«¡{name}! ¿Viste la cara del chico? ¡Dijo el nombre de Sawako como si fuera un trofeo!», exclama Chizuru, y enseguida baja el tono para no asustar a nadie.", "«{name}, juro que casi me emociono. Ese nombre suena bien en voz alta, ¿sabes?», dice Chizuru, con los ojos brillantes."],
+          me: ["«Gracias por levantarte así. Nunca había sentido que alguien me defendiera sin hacerme sentir pequeña.»", "«Chizuru defiende a quienes quiere a su manera: ruidosa, pero siempre sincera.»"],
+          close: ["«Para eso estamos», contesta Chizuru, golpeándose el pecho. «Y si alguien se equivoca, ¡lo practicamos hasta que le salga!».", "«¡Entonces mañana lo repetimos todos juntos!», contesta Chizuru entre risas. «Hasta que nadie se acuerde del apodo»."]
+        }
+      }
+    },
+    {
+      friends: true,
+      title: "Repaso en la biblioteca",
+      gameTitle: "Tarde de repaso",
+      background: "./assets/ce2746afefa289210a09a4412149d437.webp",
+      sign: "SALA<br>DE ESTUDIO",
+      clue: "Libreta",
+      storyLabel: "BIBLIOTECA",
+      choiceTitle: "Atreverse a preguntar",
+      clueText: "La libreta de repaso tiene tres colores de resaltador y flechas que conectan ideas. En una esquina hay una pregunta sin respuesta, escrita con letra pequeña. Preguntar no es un fallo: es el primer paso para entender.",
+      panels: [
+        "Se acercan los exámenes y la biblioteca del instituto se llena de un silencio estudioso. Chizuru llega con una pila de cuadernos y cara de rendición anticipada; Ayane, con un termo de té y una lista de temas ordenada por prioridad.",
+        "Sawako ha reservado una mesa grande al fondo. Reparte sus apuntes con cuidado y explica un tema difícil con una paciencia que sorprende a todos. Nadie se burla de ella ni de las preguntas ajenas; por primera vez, estudiar se siente como estar acompañada.",
+        "Ryu se asoma desde otra mesa, tan tranquilo como siempre, y comenta algo sobre el cansancio. Chizuru se sonroja un segundo, finge que no pasa nada y vuelve a su cuaderno con una concentración exagerada que no engaña a Ayane.",
+        "Kazehaya se sienta frente a Sawako y confiesa que una fórmula se le resiste. Ella duda: no quiere equivocarse delante de todos. Aun así plantea su respuesta, y descubre que un error dicho en voz alta se corrige entre varios sin que nadie se sienta juzgado.",
+        "Cae la tarde y la bibliotecaria avisa que cierran pronto. Nadie quiere irse todavía. Mientras recogen, Ayane propone repetir el plan la semana siguiente; Sawako acepta sin pensarlo demasiado y se da cuenta de que ya no cuenta los días, solo espera el próximo encuentro."
+      ],
+      greeting: "La luz dorada entra por los ventanales de la biblioteca. Ayane revisa sus notas y Chizuru bosteza con dramatismo. Sawako ordena su libreta junto a la mesa. Hay trabajo por delante, pero también ganas de hacerlo juntos.",
+      prompt: "Sawako duda si preguntar lo que no entiende. ¿Qué le dices al grupo?",
+      promptAlt: "Sawako duda si preguntar. ¿Cómo haces que sienta que su pregunta es bienvenida?",
+      options: [
+        ["«Hay algo que no entiendo. ¿Me ayudan a verlo juntas?»", "«Yo también tengo dudas. ¿Las revisamos entre todos?»", 3],
+        ["«Creo que me equivoqué. ¿Puedo intentarlo otra vez?»", "«Equivocarse es parte de aprender. Inténtalo, aquí te escuchamos.»", 3],
+        ["Anotar la duda en la libreta y esperar a que sea más fácil preguntarla.", "Dejarle una nota discreta con la pregunta para que la responda a su ritmo.", 2]
+      ],
+      reply: "La duda no desaparece de golpe, pero entre varias explicaciones distintas la fórmula por fin tiene sentido. {other} respira con alivio. Chizuru celebra como si hubieran ganado un campeonato y Ayane le pide que baje la voz sin esconder su sonrisa.",
+      minigame: "courage",
+      talk: {
+        ayane: {
+          open: ["«Hice un plan de repaso por colores, pero sé que los planes cambian», dice Ayane, empujando una taza de té hacia ti.", "«{name}, esta vez preguntaste antes de que el problema creciera. Eso se nota», dice Ayane, anotando algo en su lista."],
+          me: ["«Preguntar me da nervios, pero con ustedes cerca me cuesta menos.»", "«No tengo todas las respuestas, pero puedo escuchar y buscar con ella.»"],
+          close: ["«Entonces empecemos por lo que sí sabemos y vayamos avanzando», responde Ayane.", "«Seguiremos así», responde Ayane. «Cada pregunta hace que el siguiente tema pese menos»."]
+        },
+        chizuru: {
+          open: ["«¡No entiendo nada de química y no me da vergüenza decirlo!», declara Chizuru, con una carcajada que hace girar la cabeza a media biblioteca.", "«{name}, ¿viste que me atreví a preguntar? ¡Hasta Ryu levantó una ceja!», dice Chizuru, intentando disimular un sonrojo."],
+          me: ["«Me alegra que lo digas sin miedo. Me recuerda que yo también puedo preguntar.»", "«Hablar sin miedo es buena idea. Yo también quiero aprender a hacerlo.»"],
+          close: ["«Aquí nadie sobra», dice Chizuru, bajando la voz. «Pregunta lo que quieras; para eso hay cuatro cabezas en esta mesa».", "«¡Y la próxima vez traigo galletas!», promete Chizuru. «Se estudia mejor comiendo»."]
+        }
+      }
+    },
+    {
+      title: "Un festival para todos",
+      gameTitle: "Preparativos del festival",
+      background: "./assets/images (1).jpg",
+      sign: "FESTIVAL<br>ESCOLAR",
+      clue: "Cartel",
+      storyLabel: "FESTIVAL",
+      choiceTitle: "Mantener la calma en equipo",
+      clueText: "El cartel del festival está a medio pintar: faltan los últimos pétalos y alguien dejó el pincel sobre la mesa. Al lado, una nota pide voluntarios sin exigir nada. Participar, a veces, empieza con acercarse a mirar.",
+      panels: [
+        "El instituto amanece cubierto de cintas de colores y carteles pintados a mano. Hoy se prepara el festival de primavera, y la clase de Sawako montará un puesto de té y dulces. Hay nervios, listas y mucho trabajo por repartir.",
+        "Kurumi, una compañera muy popular, coordina a un grupo y reparte tareas con una sonrisa impecable. Al ver a Sawako duda un instante: aún no sabe si debe sumarla a su equipo. No es hostil, solo cautelosa, y Sawako lo nota sin tomarlo como una puerta cerrada.",
+        "Sawako ofrece su ayuda sin pedir un puesto especial. Se encarga de las tazas, las etiqueta con cuidado y las reparte por las mesas. Pasa horas sin sentarse ni quejarse, hasta que Kurumi repara en todo el trabajo silencioso que ha terminado sin que nadie se lo pidiera.",
+        "Surge un problema de última hora: falta una caja de dulces. El grupo se tensa y alguien sugiere buscar a quien llegó tarde. Sawako propone buscar primero la caja y no al culpable; Kazehaya ya revisa el almacén mientras Ayane y Chizuru se reparten los pasillos como una brigada de rescate.",
+        "La caja aparece junto a la puerta, tapada por una cortina. Todos se ríen de puro alivio. Kurumi admite que juzgó sin conocerla y le propone servir juntas el primer turno. El festival empieza con la clase unida y Sawako, al frente, sostiene una bandeja con una sonrisa nueva."
+      ],
+      greeting: "El patio huele a té caliente y a cinta recién cortada. Kazehaya ayuda a colgar el último cartel; Ayane y Chizuru discuten entre risas dónde poner la mesa de dulces. Sawako sostiene una bandeja con la mirada de quien llevaba tiempo esperando este día.",
+      prompt: "Hay una caja de dulces perdida y el grupo está tenso. ¿Cómo ayudas a mantener la calma?",
+      promptAlt: "El grupo se tensa por un error. ¿Cómo ayudas a Sawako a mantener la calma y buscar soluciones?",
+      options: [
+        ["«Busquemos la caja primero. Después veremos qué pasó.»", "«Sawako tiene razón: busquemos juntos antes de culpar a nadie.»", 3],
+        ["«Cometer un error no nos hace menos equipo. Dividamos los pasillos.»", "«Dividámonos por zonas y volvemos a vernos en cinco minutos.»", 3],
+        ["Ofrecerme a quedarme en el puesto mientras los demás buscan.", "Quedarme con ella en el puesto para que no cargue sola con todo.", 2]
+      ],
+      reply: "Entre varias manos, la búsqueda es rápida y ordenada. {other} sonríe al ver que nadie terminó señalando a otra persona. Al otro lado del patio suena la música del festival y el grupo vuelve al puesto sin rencores.",
+      minigame: null,
+      talk: {
+        main: {
+          open: ["«Faltan pocos minutos para abrir y siento un cosquilleo en el estómago», dice {speaker}, acomodando una cinta.", "«{name}, mira lo que lograron: nadie buscó culpables y el puesto sigue en pie», dice {speaker}, con una sonrisa."],
+          me: ["Sawako respira hondo y mira las mesas, los carteles y a sus amigos. Por primera vez no siente que observa desde fuera: está dentro del lugar y es parte de él.", "Kazehaya observa el puesto y al grupo reunido. Piensa que nadie necesitó una gran frase para mantener la calma: bastó con escuchar y repartir el trabajo entre todos."],
+          close: ["«Gracias por estar aquí», responde {speaker}. «Pase lo que pase en el festival, ya lo estamos viviendo juntos».", "«Gracias por llegar hasta aquí», responde {speaker}. «Lo que sigue también lo recorremos a nuestro ritmo, con todos ellos al lado»."]
+        }
+      }
+    },
+    {
+      friends: true,
+      title: "Un almuerzo para compartir",
+      gameTitle: "La hora del almuerzo",
+      background: "./assets/images.jpg",
+      sign: "PATIO<br>DEL ALMUERZO",
+      clue: "Bento",
+      storyLabel: "ALMUERZO",
+      choiceTitle: "Ofrecer un lugar en la mesa",
+      clueText: "La caja de almuerzo de Sawako guarda una nota doblada con el menú del día, escrita con letra cuidadosa por si alguien quería probar un poco. No es una prueba ni una invitación forzada; es otra forma de decir «aquí también hay lugar para ti».",
+      panels: [
+        "Llega el mediodía y el patio se llena de cajas de almuerzo abiertas y conversaciones que se cruzan. Sawako carga la suya con las dos manos, como si llevara algo frágil. Hace semanas comía sola; hoy sabe que alguien podría hacerle sitio.",
+        "Ayane abre su caja y descubre que su plato favorito se repite por tercera vez en la semana. Chizuru, en cambio, vuelve de la tienda con tres panes y ninguna idea de cómo repartirlos. Entre las dos improvisan un menú que cambia a cada minuto.",
+        "Sawako les ofrece probar el relleno que preparó con su abuela. Teme que sepa raro o que parezca demasiado casero, pero Chizuru lo prueba con los ojos cerrados y declara que es el mejor descubrimiento del trimestre. Ayane lo prueba despacio y pregunta por la receta.",
+        "Una compañera de otra clase se detiene a mirar desde lejos. Sawako lo nota: conoce esa manera de quedarse en el borde de un grupo. Duda un instante, porque no quiere incomodar, y luego mueve su bolso para dejar libre un hueco en la banca.",
+        "La compañera acepta, se sienta y confiesa que nunca se atrevía a acercarse. Nadie hace un discurso; solo se reparten el pan y se ríen cuando Chizuru deja caer un onigiri. Sawako comprende que hacer sitio también es una manera de agradecer el que le hicieron."
+      ],
+      greeting: "El patio huele a arroz recién abierto y a fruta pelada. Ayane ordena sus palillos y Chizuru cuenta, con cara de tragedia, que se le olvidó el postre. Sawako sostiene su caja con una sonrisa insegura, pero dispuesta a compartirla.",
+      prompt: "Alguien se detiene cerca de la banca sin atreverse a sentarse. ¿Qué haces?",
+      promptAlt: "Sawako ha notado a alguien que mira desde lejos. ¿Cómo la animas a invitarla?",
+      options: [
+        ["«Hay espacio aquí. ¿Quieres acompañarnos a almorzar?»", "«Sawako sabe lo que se siente. Anímate a invitarla, yo te acompaño.»", 3],
+        ["«Preparé de más. ¿Te gustaría probar un poco?»", "«Si quieres compartir tu almuerzo, es una buena forma de empezar.»", 3],
+        ["Sonreír desde la banca y esperar a que decida acercarse.", "Quedarme cerca y no apresurarla, por si prefiere acercarse sola.", 2]
+      ],
+      reply: "La compañera se sienta con cuidado y acepta un trozo de tortilla. {other} sonríe al ver la escena. Chizuru anuncia que la banca oficialmente necesita más sitio, y Ayane responde que ya se encargará de conseguirlo.",
+      minigame: null,
+      talk: {
+        ayane: {
+          open: ["«Estaba pensando que una mesa se parece a una amistad: al principio parece pequeña, y luego descubres que cabe más gente», dice Ayane, repartiendo servilletas.", "«{name}, hoy fuiste tú quien dejó un hueco libre. Lo noté, y creo que ella también», dice Ayane, con una sonrisa tranquila."],
+          me: ["«Antes yo era la que miraba desde lejos. Hoy me tocó hacer espacio y me dio mucha alegría.»", "«Sawako lo hizo sin pensarlo demasiado. A veces la bondad llega antes que las palabras.»"],
+          close: ["«Eso es lo que hace especial a este grupo», responde Ayane. «Nadie tuvo que pedir permiso para entrar».", "«Así se construye un lugar», responde Ayane. «Con gestos pequeños que se repiten todos los días»."]
+        },
+        chizuru: {
+          open: ["«¡{name}! Si fuera por mí, esta banca sería una fiesta permanente, pero tú le pusiste el ambiente justo», dice Chizuru, con la boca llena.", "«{name}, ¿viste lo que hiciste? ¡Casi nadie se atreve a invitar! Yo me quedo callada de la emoción», dice Chizuru, y se tapa la boca al darse cuenta de lo que dijo."],
+          me: ["«Gracias por probar mi comida sin hacer caras. Me dio confianza.»", "«Chizuru siempre sabe hacer sentir bien a los demás, incluso cuando se le cae el almuerzo.»"],
+          close: ["«¡Es que tu comida estaba rica!», responde Chizuru. «Y además, ahora tengo excusa para pedirte la receta».", "«¡Prometo guardar siempre un trozo para quien llegue!», contesta Chizuru. «Y no solo de pan»."]
+        }
+      }
+    },
+    {
+      title: "Cambio de asientos",
+      gameTitle: "El sorteo de la clase",
+      background: "./assets/images (2).jpg",
+      sign: "SALÓN<br>DE CLASES",
+      clue: "Papeleta",
+      storyLabel: "ASIENTOS",
+      choiceTitle: "Saludar al nuevo vecino de mesa",
+      clueText: "La papeleta del sorteo tiene un número escrito con lápiz y una esquina arrugada de tanto apretarla. Sawako la sostuvo con las dos manos antes de abrirla. Un número no decide cómo será el trato con los demás, pero sí puede abrir una puerta.",
+      panels: [
+        "Esta mañana, el profesor anuncia un cambio de asientos. Toda la clase protesta y Sawako no dice nada, pero siente que algo se le encoge en el pecho. Se había acostumbrado a su rincón, a su ventana y a las caras conocidas que lo rodeaban.",
+        "Los números se reparten desde una caja y las bromas se multiplican. Chizuru jura que tiene un presentimiento sobre su suerte; Ayane espera con calma. Sawako sostiene su papeleta hasta que le tiemblan los dedos, y al fin la abre.",
+        "Su nueva mesa queda en el centro del aula, rodeada de compañeros con quienes casi nunca habló. Al sentarse, escucha un murmullo de curiosidad. No sabe si es bienvenida o es solo una pausa; respira hondo y deja sus cuadernos con cuidado.",
+        "Su nuevo vecino de mesa, un chico algo distraído, le pregunta si puede pedir prestado un lápiz. Sawako tarda en responder porque busca la mejor manera de decir que sí. Cuando por fin le entrega el lápiz, el chico se ríe: acaba de notar que él tenía otro en la oreja.",
+        "La risa suena amable, y Sawako se descubre riéndose también. En el fondo del aula, Kazehaya la mira de reojo y sonríe; no hace falta que se acerque. Entiende que cambiar de lugar puede ser un poco incómodo, pero también una oportunidad para conocer gente nueva."
+      ],
+      greeting: "El aula está llena de sillas arrastradas y cuadernos que cambian de dueño. Sawako coloca sus cosas en la mesa del centro con mucho cuidado. A pocos pasos, {other} espera a que el movimiento termine para poder saludarla sin interrumpir.",
+      prompt: "Tu nuevo compañero de mesa te saluda con timidez. ¿Cómo respondes?",
+      promptAlt: "Sawako tiene un compañero de mesa nuevo y no sabe cómo empezar. ¿Cómo le das confianza?",
+      options: [
+        ["«Hola, soy Sawako. Encantada de compartir mesa contigo.»", "«No te preocupes si es difícil empezar. Ya habrá tiempo de conocerse.»", 3],
+        ["«Puedo prestarte mi lápiz si lo necesitas. Tengo de sobra.»", "«Un gesto pequeño, como prestar un lápiz, ayuda a romper el hielo.»", 3],
+        ["Sonreír y esperar a que él empiece la conversación.", "Quedarme cerca por si ella quiere que la ayude a empezar.", 2]
+      ],
+      reply: "El compañero se anima a presentarse y menciona que le gusta dibujar. {other} se acerca un momento a saludar y ofrece una sonrisa de aliento. Sawako descubre que cambiar de mesa no significa perderlo todo, sino sumar caras nuevas.",
+      minigame: null,
+      talk: {
+        main: {
+          open: ["«Cambiar de lugar da un poco de miedo, pero me alegra haber visto cómo te presentaste», dice {speaker}, apoyándose en un pupitre.", "«{name}, parece que ya te acostumbraste a tu nueva mesa. Fue más rápido de lo que pensé», dice {speaker}, con una sonrisa."],
+          me: ["Sawako reconoce que al principio quiso volver a su rincón, pero ahora entiende que los lugares no son lo importante: lo son las personas que los llenan.", "Kazehaya piensa que él también tuvo que aprender a cambiar de sitio y a conocer gente nueva, y que esa tarea nunca termina."],
+          close: ["«Lo hiciste bien», responde {speaker}. «Y si en algún momento te sientes incómodo, podemos volver a hablar».", "«Estoy contento de que te hayas sentado donde te tocó», responde {speaker}. «Se ve que los demás también»."]
+        }
+      }
+    },
+    {
+      friends: true,
+      title: "Determinación",
+      gameTitle: "Un paso decidido",
+      background: "./assets/ce2746afefa289210a09a4412149d437.webp",
+      sign: "AULA<br>DE TAREAS",
+      clue: "Lista de tareas",
+      storyLabel: "DECISIÓN",
+      choiceTitle: "Tomar una decisión propia",
+      clueText: "La lista de tareas de la clase tiene un nombre casi borrado al final: el de Sawako, escrito con trazo firme para limpiar el aula después de las clases. Nadie se lo pidió; ella decidió apuntarse. Elegir por uno mismo también es una forma de valentía.",
+      panels: [
+        "Un día cualquiera, Sawako se queda mirando la lista de tareas de limpieza. Nadie quiere el turno de la tarde. Ayane sugiere dejarlo al azar, y Chizuru ya está pensando en una excusa. Sawako siente que debería decir algo, pero no encuentra el momento.",
+        "Durante la tarde, repasa las razones por las que dudaba. Teme parecer demasiado servicial, o que la tomen por alguien que quiere llamar la atención. Aun así, algo dentro de ella le dice que el miedo no es una buena razón para quedarse callada.",
+        "Respira hondo, camina hasta el frente del aula y escribe su nombre en la lista. No lo hace por obligación ni para impresionar a nadie; lo hace porque quiere. Al soltar el marcador, descubre que sus manos ya no tiemblan tanto como antes.",
+        "Ayane se acerca y escribe su nombre debajo, sin comentar nada. Chizuru las mira un segundo, suspira con teatralidad y añade el suyo. Pocos minutos después, la lista tiene seis nombres más. Un gesto decidido puede ser contagioso.",
+        "Al terminar el día, el aula brilla bajo la luz anaranjada y el trabajo compartido resulta ligero. Sawako se apoya en una escoba y piensa que su decisión no cambió el mundo, pero sí su manera de mirarse: ya no es alguien que espera, sino alguien que elige."
+      ],
+      greeting: "El sol de la tarde dibuja franjas anaranjadas sobre el piso del aula. Ayane revisa la lista y Chizuru finge buscar la escoba más pequeña. Sawako sostiene el marcador con firmeza, lista para dar un paso que lleva días pensando.",
+      prompt: "Sawako quiere apuntarse al turno de limpieza. ¿Cómo la acompañas?",
+      promptAlt: "Sawako quiere dar un paso por su cuenta. ¿Cómo la apoyas sin decidir por ella?",
+      options: [
+        ["«Quiero hacerlo. Me gustaría ayudar a que el aula quede bien.»", "«Es tu decisión, Sawako. Estaré aquí si necesitas algo.»", 3],
+        ["«Me da nervios, pero prefiero intentarlo a quedarme con la duda.»", "«Si te sientes lista, adelante. Nadie te va a juzgar por intentarlo.»", 3],
+        ["Esperar a ver si alguien más se anima y sumarme después.", "Acompañarla con el marcador en la mano, sin apresurarla.", 2]
+      ],
+      reply: "El nombre queda escrito con trazo firme y otros compañeros lo siguen. {other} asiente con respeto. Chizuru levanta una escoba como si fuera una bandera, y Ayane sonríe al ver que el aula se llena de voces y risas mientras se reparten las tareas.",
+      minigame: "courage",
+      talk: {
+        ayane: {
+          open: ["«Decidir algo por uno mismo siempre cuesta, pero después se siente como abrir una ventana», dice Ayane, recogiendo un trapo.", "«{name}, lo hiciste sin esperar a que nadie te lo pidiera. Eso cambia el ambiente de toda una clase», dice Ayane."],
+          me: ["«Tenía miedo de parecer exagerada, pero ahora sé que mi decisión importa.»", "«Sawako se animó sola. Yo solo quise estar cerca por si me necesitaba.»"],
+          close: ["«Con eso basta», responde Ayane. «No hace falta que los demás lo entiendan al instante».", "«Seguirás sorprendiéndote», responde Ayane. «Ya verás cuánto te alegra cada decisión propia»."]
+        },
+        chizuru: {
+          open: ["«¡{name}! ¿Quién iba a decir que limpiar el aula sería tan emocionante?», exclama Chizuru, agitando la escoba.", "«{name}, juro que casi me escondo cuando vi la lista, pero verte decidida me dio vergüenza de mí misma», dice Chizuru, riendo."],
+          me: ["«Gracias por apuntarte conmigo. Se siente más ligero cuando se hace en grupo.»", "«Chizuru tiene la costumbre de contagiar ánimo, aunque a veces sea sin querer.»"],
+          close: ["«¡Para eso están los equipos!», responde Chizuru. «Si alguien se cansa, le pasamos la escoba».", "«¡Y después nos merecemos un helado!», responde Chizuru. «Que la valentía también se celebra»."]
+        }
+      }
+    },
+    {
+      title: "Un mensaje malinterpretado",
+      gameTitle: "El camino de regreso",
+      background: "./assets/d0f72c8f6cbc3c3fe3e52829d3856469.webp",
+      sign: "CAMINO<br>DE VUELTA",
+      clue: "Mensaje",
+      storyLabel: "MALENTENDIDO",
+      choiceTitle: "Preguntar antes de suponer",
+      clueText: "El mensaje está escrito con prisa y le faltan dos palabras clave, lo que cambia su sentido por completo. Quien lo leyó solo vio lo que temía ver. Una pregunta a tiempo habría bastado para entenderlo; basta una frase más para que la duda no crezca.",
+      panels: [
+        "La tarde es tibia y el camino de vuelta está casi vacío. Sawako camina sola, repasando mentalmente una conversación que no terminó de entender. Un mensaje recibido hace horas le sigue dando vueltas en la cabeza y le aprieta el estómago.",
+        "Alguien le contó que Kazehaya dijo algo sobre ella, sin explicar bien qué. En su mente, la frase se transforma en lo peor: que lo molestó, que se cansó de su torpeza. Cada paso aumenta la duda, y su respiración se vuelve más corta.",
+        "Kurumi la alcanza en la esquina y le habla con amabilidad, pero deja caer comentarios que no ayudan: «Quizá deberías darle espacio». Sawako lo toma como una confirmación. Agradece el consejo por educación y sigue caminando con el corazón encogido.",
+        "Más adelante, encuentra a Kazehaya esperándola junto a un poste. Está agitado, como si hubiera corrido; trae un papel arrugado en la mano. Antes de que ella hable, él explica que quiso aclarar algo y que su mensaje salió mal escrito. Su voz suena sincera y preocupada.",
+        "Sawako comprende que la frase, tal como la había imaginado, no existía. Se ríen del malentendido, aunque con un poco de nervios. Aprende que preguntar y escuchar es mejor que adivinar, y que una duda dicha en voz alta pesa menos que una guardada."
+      ],
+      greeting: "El camino de regreso se tiñe de naranja y las sombras se alargan. Kazehaya espera junto al poste con un papel arrugado en la mano. Sawako se detiene a unos pasos, con la duda todavía latiendo bajo el pecho.",
+      prompt: "Hubo un malentendido por un mensaje mal escrito. ¿Cómo lo resuelves?",
+      promptAlt: "Sawako cree que algo salió mal por tu mensaje. ¿Cómo lo aclaras con calma?",
+      options: [
+        ["«Leí tu mensaje y me confundí. ¿Me explicas qué quisiste decir?»", "«Quiero aclarar el mensaje. Seguro que no quise decir lo que parece.»", 3],
+        ["«Prefiero preguntarte a quedarme imaginando cosas.»", "«Gracias por esperar. Dime lo que sentiste y lo hablamos sin prisa.»", 3],
+        ["Guardar el mensaje y esperar a que pase el momento incómodo.", "Dar un paso atrás y esperar a que ella decida cuándo hablar.", 2]
+      ],
+      reply: "La explicación es sencilla y el nudo se deshace poco a poco. {other} suspira aliviado y le pide que, la próxima vez, pregunte antes de suponer. Caminan juntos el resto del trayecto, con una confianza un poco más firme que antes.",
+      minigame: null,
+      talk: {
+        main: {
+          open: ["«Corrí para alcanzarte porque no quería que te quedaras con una idea equivocada», dice {speaker}, recuperando el aliento.", "«{name}, me alegra que preguntaras. Si no, la duda habría crecido en silencio», dice {speaker}, con una sonrisa aliviada."],
+          me: ["Sawako reconoce que, al leer el mensaje, su mente corrió hacia lo peor. Ahora entiende que escuchar la versión de la otra persona es una forma de cuidar la amistad.", "Kazehaya piensa que escribir con prisa fue un error, y que hablar en persona lo habría evitado. Se promete explicar mejor lo que siente."],
+          close: ["«A veces uno imagina más de lo que ocurre», responde {speaker}. «Lo importante es que lo aclaramos».", "«Gracias por darme la oportunidad de explicarme», responde {speaker}. «Es mejor hablar claro y a tiempo»."]
+        }
+      }
+    },
+    {
+      friends: true,
+      title: "Una tarde de verano",
+      gameTitle: "El río en vacaciones",
+      background: "./assets/images (1).jpg",
+      sign: "TARDE<br>DE VERANO",
+      clue: "Abanico",
+      storyLabel: "VERANO",
+      choiceTitle: "Proponer un plan en grupo",
+      clueText: "El abanico tiene un dibujo de pétalos y una frase escrita a lápiz en una esquina: «Nos vemos el sábado». La tinta es nueva y el papel está tibio, como si alguien lo hubiera usado hace un momento. Un plan sencillo puede ser el comienzo de un buen recuerdo.",
+      panels: [
+        "Llega el verano y con él las vacaciones. El aire huele a hierba tibia y las cigarras zumban sin parar. Sawako lee un mensaje de Ayane en el que propone pasar una tarde junto al río. Lo relee tres veces antes de atreverse a responder.",
+        "El sábado, Sawako llega con una cesta de frutas y la sensación de que lleva algo importante entre las manos. Chizuru ya está descalza en la orilla, y Ayane extiende una manta con calma. Nadie le pide nada especial; solo que se siente a su lado.",
+        "Ryu aparece más tarde con una bolsa de hielo y una caña de pescar que nadie pidió. Chizuru intenta comportarse con naturalidad, pero se le cae un zapato al agua. Ayane se ríe con discreción y Sawako corre a rescatarlo con las medias mojadas hasta las rodillas.",
+        "Kazehaya llega al caer la tarde, algo agitado, con una sonrisa que contagia al grupo. Se sienta junto a Sawako y le cuenta que casi no pudo venir. Ella comprende que, para él, estar ahí también fue una decisión. El río refleja los últimos rayos de sol.",
+        "Al anochecer, el grupo se queda en silencio mirando el agua. Sawako piensa en cuántas cosas cambiaron desde la primavera: ya no cuenta las miradas, sino los momentos. Mientras los mosquitos zumban y alguien reparte el último trozo de sandía, comprende que este verano será distinto."
+      ],
+      greeting: "La luz dorada se desliza sobre el agua y las cigarras llenan el aire. Ayane acomoda una manta junto a la orilla, y Chizuru intenta atrapar un zapato que flota río abajo. Sawako sostiene una cesta de frutas con los ojos brillantes.",
+      prompt: "El grupo busca un plan para el próximo fin de semana. ¿Qué propones?",
+      promptAlt: "Sawako quiere proponer un plan pero duda. ¿Cómo la animas a hacerlo?",
+      options: [
+        ["«¿Qué les parece si el próximo sábado vamos a ver los fuegos artificiales?»", "«Si tienes una idea, ¡dila! Seguro que todos estaremos encantados.»", 3],
+        ["«Me gustaría preparar algo para llevar. ¿Alguien quiere ayudarme?»", "«Tu cesta estuvo genial. ¿Te animas a repetirla para el próximo plan?»", 3],
+        ["Decir que lo que decidan está bien y acompañar al grupo.", "Dejar que ella tome la iniciativa y acompañarla en lo que elija.", 2]
+      ],
+      reply: "Chizuru lanza un grito de alegría y Ayane sonríe ante la idea. {other} asiente con entusiasmo. Mientras el cielo se oscurece, empiezan a repartir tareas y bromas para el próximo plan, y el río sigue su curso como si también quisiera participar.",
+      minigame: null,
+      talk: {
+        ayane: {
+          open: ["«El verano tiene algo especial: hace que los planes parezcan más fáciles», dice Ayane, mientras pela una naranja.", "«{name}, me alegra que hayas propuesto algo. Ahora siento que de verdad somos un grupo», dice Ayane."],
+          me: ["«Nunca pensé que tendría tantos planes en vacaciones. Gracias por invitarme.»", "«Sawako tiene ideas más hermosas de lo que cree. Solo necesita atreverse a decirlas.»"],
+          close: ["«Lo bonito es que no hay prisa», responde Ayane. «Cada plan puede crecer a su ritmo».", "«Y todavía quedan muchos veranos por delante», responde Ayane. «No lo olvides»."]
+        },
+        chizuru: {
+          open: ["«¡{name}! ¿Viste mi zapato? Se fue de viaje sin avisar», dice Chizuru, escurriendo agua de la media.", "«{name}, ¿puedes creer que ya estamos organizando el próximo plan? ¡Qué rápido pasa el tiempo!», dice Chizuru, con las manos en las mejillas."],
+          me: ["«Contigo cerca, hasta perder un zapato se vuelve una aventura divertida.»", "«A Chizuru todo le parece una aventura, y eso hace que el grupo nunca se aburra.»"],
+          close: ["«¡Y la próxima vez traigo un zapato de repuesto!», responde Chizuru, entre risas.", "«¡Será el mejor verano de todos!», responde Chizuru. «Y tú vas a recordarlo con una sonrisa»."]
+        }
+      }
     }
   ];
 
@@ -288,9 +591,9 @@
   }
 
   function updateSincerity(points) {
-    sincerity = Math.min(20, sincerity + points);
+    sincerity = Math.min(maxSincerity(), sincerity + points);
     $("#sincerity-value").textContent = String(sincerity);
-    $("#sincerity-fill").style.width = `${sincerity * 5}%`;
+    $("#sincerity-fill").style.width = `${(sincerity / maxSincerity()) * 100}%`;
   }
 
   function setImage(image, src, alt) {
@@ -298,6 +601,17 @@
     image.dataset.fallbackApplied = "false";
     image.src = src;
     image.alt = alt;
+  }
+
+  const maxSincerity = () => Math.max(30, chapters.length * 3);
+
+  function hasFriends() {
+    return Boolean(chapters[chapterIndex].friends);
+  }
+
+  function goNextChapter() {
+    if (chapterIndex >= chapters.length - 1) showEnding();
+    else startChapter(chapterIndex + 1);
   }
 
   function chapterLabel(index = chapterIndex) {
@@ -327,9 +641,9 @@
     companionPosition = 56;
     $("#chapter-picker").value = String(chapterIndex);
     $("body").dataset.chapter = String(chapterIndex);
-    $("#home-eyebrow").textContent = `KIMI NI TODOKE · CAPÍTULO ${chapterIndex + 1} DE 5`;
+    $("#home-eyebrow").textContent = `KIMI NI TODOKE · CAPÍTULO ${chapterIndex + 1} DE ${chapters.length}`;
     $("#start-button").innerHTML = `Comenzar el capítulo <span aria-hidden="true">→</span>`;
-    $("#cover-caption").innerHTML = `${chapterIndex + 1} de 5 capítulos<br>para llegar a ti`;
+    $("#cover-caption").innerHTML = `${chapterIndex + 1} de ${chapters.length} capítulos<br>para llegar a ti`;
     if (showHome) {
       showScreen("home");
       return;
@@ -346,7 +660,7 @@
   function renderStoryPanel() {
     const chapter = chapters[chapterIndex];
     const player = characters[selectedPlayer];
-    const isFriendsChapter = chapterIndex === 2;
+    const isFriendsChapter = hasFriends();
     $("#story-eyebrow").textContent = `${chapterLabel()} · ESCENA ${chapterIndex + 1}.1`;
     $("#story-title").textContent = chapter.title;
     $("#story-subtitle").textContent = `Viñetas narradas · ${storyIndex + 1} de ${chapter.panels.length}`;
@@ -354,7 +668,7 @@
     $("#story-next").innerHTML = storyIndex === chapter.panels.length - 1
       ? 'Ir a la escena jugable <span aria-hidden="true">→</span>'
       : 'Siguiente viñeta <span aria-hidden="true">→</span>';
-    $("#story-background-label").textContent = chapterIndex === 0 ? "SAKURA" : chapterIndex === 2 ? "AMISTAD" : "INSTITUTO";
+    $("#story-background-label").textContent = chapter.storyLabel || (chapterIndex === 0 ? "SAKURA" : hasFriends() ? "AMISTAD" : "INSTITUTO");
     setImage($("#story-figure"), player.image, player.name);
     setImage($("#story-friend"), isFriendsChapter ? "./assets/Anime_-_Chizuru.webp" : player.otherImage, isFriendsChapter ? "Chizuru Yoshida" : player.other);
     $("#story-secondary").hidden = !isFriendsChapter;
@@ -382,11 +696,11 @@
     companionPosition = 56;
     setImage($("#player").querySelector(".character-art"), player.image, player.name);
     setImage(friend.querySelector(".character-art"),
-      chapterIndex === 2 ? "./assets/Ayane.webp" : player.otherImage,
-      chapterIndex === 2 ? "Ayane Yano" : player.other);
-    $("#companion").classList.toggle("visible", chapterIndex === 2);
-    $("#companion").setAttribute("aria-hidden", String(chapterIndex !== 2));
-    $("#friend").setAttribute("aria-label", chapterIndex === 2 ? "Ayane Yano" : player.other);
+      hasFriends() ? "./assets/Ayane.webp" : player.otherImage,
+      hasFriends() ? "Ayane Yano" : player.other);
+    $("#companion").classList.toggle("visible", hasFriends());
+    $("#companion").setAttribute("aria-hidden", String(!hasFriends()));
+    $("#friend").setAttribute("aria-label", hasFriends() ? "Ayane Yano" : player.other);
     $("#field-memory").src = chapter.background;
     $("#field-sign").innerHTML = chapter.sign;
     $("#clue-label").textContent = chapter.clue;
@@ -421,7 +735,7 @@
     const nearPerson = target && Math.abs(playerPosition - target.position) <= 19;
     $("#game-hint").textContent = !clueInspected
       ? nearClue ? `¡Encontraste una pista! Pulsa INSPECCIONAR` : `Busca e inspecciona el ${chapters[chapterIndex].clue.toLocaleLowerCase("es")} antes de hablar`
-      : nearPerson ? `¡Estás cerca de ${target.name}! Pulsa INTERACTUAR` : `Acércate a ${chapterIndex === 2 ? "Ayane o Chizuru" : characters[selectedPlayer].other}`;
+      : nearPerson ? `¡Estás cerca de ${target.name}! Pulsa INTERACTUAR` : `Acércate a ${hasFriends() ? "Ayane o Chizuru" : characters[selectedPlayer].other}`;
   }
 
   function startMovement(direction) {
@@ -438,7 +752,7 @@
   }
 
   function nearestCharacter() {
-    if (chapterIndex === 2) {
+    if (hasFriends()) {
       const friends = [
         { id: "ayane", name: "Ayane", position: friendPosition },
         { id: "chizuru", name: "Chizuru", position: companionPosition }
@@ -465,7 +779,7 @@
     $("#field-clue").classList.add("inspected");
     $("#clue-label").textContent = "Pista vista";
     $("#field-clue").setAttribute("aria-label", "Pista inspeccionada");
-    $("#game-hint").textContent = `Pista encontrada. Ahora puedes acercarte a ${chapterIndex === 2 ? "Ayane o Chizuru" : characters[selectedPlayer].other}.`;
+    $("#game-hint").textContent = `Pista encontrada. Ahora puedes acercarte a ${hasFriends() ? "Ayane o Chizuru" : characters[selectedPlayer].other}.`;
     $("#action-button").textContent = "Interactuar";
     $("#action-button").dataset.step = "interact";
     const clueText = chapters[chapterIndex].clueText;
@@ -477,6 +791,18 @@
     const playerName = characters[selectedPlayer].name;
     const warmResponse = sincerity >= 8;
     const familiarName = target.name;
+    const custom = chapter.talk && chapter.talk[target.id];
+    if (custom) {
+      const fill = (text) => text
+        .replaceAll("{name}", playerName)
+        .replaceAll("{other}", characters[selectedPlayer].other)
+        .replaceAll("{speaker}", target.name);
+      return [
+        { speaker: target.name, text: fill(custom.open[warmResponse ? 1 : 0]) },
+        { speaker: playerName, text: fill(custom.me[selectedPlayer === "sawako" ? 0 : 1]) },
+        { speaker: target.name, text: fill(custom.close[warmResponse ? 1 : 0]) }
+      ];
+    }
     let opening;
     let playerLine;
     let closing;
@@ -566,8 +892,8 @@
       setDialogue(step.speaker, step.text);
       return;
     }
-    if (chapterIndex === 4) {
-      showEnding();
+    if (!chapters[chapterIndex].options.length) {
+      goNextChapter();
       return;
     }
     renderChoices();
@@ -577,6 +903,7 @@
     const chapter = chapters[chapterIndex];
     $("#choice-eyebrow").textContent = `${chapterLabel()} · ESCENA ${chapterIndex + 1}.3`;
     $("#choice-title").textContent = chapterIndex === 0 ? "Responder al saludo" : chapterIndex === 3 ? "Dar un paso con sinceridad" : chapterIndex === 1 ? "Hablar frente a los rumores" : "Una amistad de confianza";
+    if (chapter.choiceTitle) $("#choice-title").textContent = chapter.choiceTitle;
     $("#choice-prompt").textContent = selectedPlayer === "kazehaya" ? chapter.promptAlt : chapter.prompt;
     const container = $("#choice-options");
     container.replaceChildren();
@@ -599,7 +926,7 @@
     const chapter = chapters[chapterIndex];
     const reply = chapter.reply.replaceAll("{other}", characters[selectedPlayer].other);
     showScreen("game");
-    setDialogue(chapterIndex === 2 ? "Ayane y Chizuru" : characters[selectedPlayer].other, reply);
+    setDialogue(hasFriends() ? "Ayane y Chizuru" : characters[selectedPlayer].other, reply);
     if (chapter.minigame) {
       $("#action-button").textContent = chapter.minigame === "petals" ? "Jugar al reto" : "Comenzar reto";
       $("#action-button").dataset.step = chapter.minigame;
@@ -609,7 +936,7 @@
     } else {
       $("#action-button").textContent = chapterIndex === 3 ? "Ir al reto" : "Continuar capítulo";
       $("#action-button").dataset.step = chapterIndex === 3 ? "courage" : "next";
-      $("#game-hint").textContent = chapterIndex === 2 ? "El compañerismo también se construye compartiendo." : "Tu voz ha sido escuchada. Puedes seguir cuando quieras.";
+      $("#game-hint").textContent = hasFriends() ? "El compañerismo también se construye compartiendo." : "Tu voz ha sido escuchada. Puedes seguir cuando quieras.";
     }
   }
 
@@ -632,7 +959,7 @@
       return;
     }
     if (step === "next") {
-      startChapter(chapterIndex + 1);
+      goNextChapter();
       return;
     }
     beginInteraction();
@@ -733,7 +1060,7 @@
 
   function showEnding() {
     clearTransientState();
-    $("#ending-message").textContent = sincerity >= 12
+    $("#ending-message").textContent = sincerity >= maxSincerity() * 0.6
       ? "Desde el primer saludo hasta las risas compartidas, Sawako ha encontrado personas que la escuchan y la comprenden. Lo que construyeron juntos también le ayuda a confiar en su propia voz."
       : "Cada encuentro dejó algo valioso. Sawako ya no está sola frente a los rumores: tiene amistades sinceras y sabe que puede seguir acercándose a los demás a su propio ritmo.";
     let saved = "";
@@ -865,7 +1192,7 @@
     });
     $("#story-skip").addEventListener("click", enterGame);
     $("#field-clue").addEventListener("click", inspectClue);
-    $("#friend").addEventListener("click", () => beginInteraction(chapterIndex === 2 ? "ayane" : "main"));
+    $("#friend").addEventListener("click", () => beginInteraction(hasFriends() ? "ayane" : "main"));
     $("#companion").addEventListener("click", () => beginInteraction("chizuru"));
     const beginHold = (direction) => (event) => {
       event.preventDefault();
@@ -913,7 +1240,7 @@
       $("#challenge-score").textContent = String(challengeCount);
       if (challengeCount >= 5) finishQuickChallenge(true);
     });
-    $("#challenge-continue").addEventListener("click", () => startChapter(chapterIndex + 1));
+    $("#challenge-continue").addEventListener("click", goNextChapter);
     document.addEventListener("keydown", (event) => {
       if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
         if (!event.repeat) startMovement(event.key === "ArrowLeft" ? -1 : 1);
