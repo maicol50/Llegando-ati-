@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6edf0">
+  <meta name="description" content="Acompaña a Sawako en cinco capítulos interactivos de amistad, sinceridad y nuevos comienzos.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+  <title>Kimi ni Todoke — Llegando a ti</title>
+</head>
+<body>
+  <canvas id="sakura-canvas" aria-hidden="true"></canvas>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="wordmark" href="./" aria-label="Kimi ni Todoke, inicio">
+        <span class="wordmark-flower" aria-hidden="true">✿</span>
+        <span>KIMI NI TODOKE</span>
+      </a>
+      <div class="topbar-actions">
+        <label class="chapter-picker-label" for="chapter-picker">Capítulo</label>
+        <select id="chapter-picker" aria-label="Seleccionar capítulo">
+          <option value="0">1 · El encuentro bajo los cerezos</option>
+          <option value="1">2 · La voz en el aula</option>
+          <option value="2">3 · Entre risas: Ayane y Chizuru</option>
+          <option value="3">4 · Un paso más cerca</option>
+          <option value="4">5 · Llegando a ti</option>
+        </select>
+        <button id="sound-toggle" class="icon-button" type="button" aria-pressed="false" aria-label="Activar narración por voz">
+          <span id="sound-icon" aria-hidden="true">◖))</span>
+          <span id="sound-label">Voz apagada</span>
+        </button>
+        <div class="voice-controls" aria-label="Controles de narración">
+          <button id="voice-repeat" class="voice-action" type="button" aria-label="Repetir narración actual" disabled>↻ Repetir</button>
+          <button id="voice-stop" class="voice-action" type="button" aria-label="Detener narración" disabled>■ Detener</button>
+          <span id="voice-status" class="voice-status" aria-live="polite">Voz apagada</span>
+        </div>
+      </div>
+    </header>
+
+    <section id="home-screen" class="screen home-screen" aria-labelledby="main-title">
+      <div class="home-copy">
+        <p id="home-eyebrow" class="eyebrow">KIMI NI TODOKE · CAPÍTULO 1 DE 5</p>
+        <h1 id="main-title">Un saludo<br><em>bajo los</em><br>cerezos.</h1>
+        <p class="intro-copy">Cinco capítulos sobre una voz que encuentra el valor para llegar a los demás. Lee cada viñeta, recorre escenas con controles táctiles o teclado y elige siempre con sinceridad.</p>
+        <div class="character-select" role="group" aria-label="Elige tu punto de vista">
+          <button class="character-choice selected" type="button" data-player="sawako" aria-pressed="true">
+            <img class="mini-person" src="./assets/Sawako.webp" data-fallback="./assets/d0f72c8f6cbc3c3fe3e52829d3856469.webp" alt="">
+            <span><strong>Sawako</strong><small>reservada y amable</small></span>
+            <span class="choice-check" aria-hidden="true">✓</span>
+          </button>
+          <button class="character-choice" type="button" data-player="kazehaya" aria-pressed="false">
+            <img class="mini-person" src="./assets/images.jpg" data-fallback="./assets/ce2746afefa289210a09a4412149d437.webp" alt="">
+            <span><strong>Kazehaya</strong><small>abierto y atento</small></span>
+            <span class="choice-check" aria-hidden="true">✓</span>
+          </button>
+        </div>
+        <button id="start-button" class="button button-primary" type="button">Comenzar el capítulo <span aria-hidden="true">→</span></button>
+        <p class="small-note">Usa ← → o los controles táctiles para moverte. Elige otro capítulo arriba cuando quieras.</p>
+      </div>
+      <div class="cover-art" aria-label="Escena de primavera con Sawako y Kazehaya">
+        <div class="sun-disc"></div>
+        <div class="branch branch-one"></div>
+        <div class="branch branch-two"></div>
+        <div class="cover-petal petal-a" aria-hidden="true">✿</div><div class="cover-petal petal-b" aria-hidden="true">✿</div>
+        <div class="cover-petal petal-c" aria-hidden="true">✿</div><div class="cover-petal petal-d" aria-hidden="true">✿</div>
+        <div class="cover-characters">
+          <img class="cover-character" src="./assets/Sawako.webp" data-fallback="./assets/d0f72c8f6cbc3c3fe3e52829d3856469.webp" alt="Sawako Kuronuma">
+          <img class="cover-character" src="./assets/images.jpg" data-fallback="./assets/ce2746afefa289210a09a4412149d437.webp" alt="Shota Kazehaya">
+        </div>
+        <span id="cover-caption" class="cover-caption">Cinco capítulos<br>para llegar a ti</span>
+      </div>
+    </section>
+
+    <section id="story-screen" class="screen story-screen hidden" aria-labelledby="story-title">
+      <div class="section-heading">
+        <p id="story-eyebrow" class="eyebrow">CAPÍTULO 1 · ESCENA 1.1</p>
+        <h2 id="story-title">El encuentro bajo los cerezos</h2>
+        <p id="story-subtitle" class="section-subtitle">Viñetas narradas</p>
+      </div>
+      <div class="manga-page">
+        <div class="manga-panel panel-wide" id="story-panel">
+          <div class="panel-art">
+            <span class="speed-lines" aria-hidden="true"></span>
+            <span class="panel-sakura" aria-hidden="true">✿</span>
+            <img class="story-figure" id="story-figure" src="./assets/Sawako.webp" data-fallback="./assets/d0f72c8f6cbc3c3fe3e52829d3856469.webp" alt="Sawako Kuronuma">
+            <img class="story-friend" id="story-friend" src="./assets/images.jpg" data-fallback="./assets/ce2746afefa289210a09a4412149d437.webp" alt="Shota Kazehaya">
+            <img class="story-secondary" id="story-secondary" src="./assets/Ayane.webp" alt="">
+            <img class="story-tertiary" id="story-tertiary" src="./assets/Anime_-_Chizuru.webp" alt="">
+            <div class="story-background"><span id="story-background-label">SAKURA</span></div>
+          </div>
+          <div class="panel-caption">
+            <span id="panel-count" class="panel-count">01 / 03</span>
+            <p id="story-text" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+      <div class="story-actions">
+        <button id="story-next" class="button button-primary" type="button">Siguiente viñeta <span aria-hidden="true">→</span></button>
+        <button id="story-skip" class="text-button" type="button">Ir a la escena jugable</button>
+      </div>
+    </section>
+
+    <section id="game-screen" class="screen game-screen hidden" aria-labelledby="game-title">
+      <div class="game-heading">
+        <div><p id="game-eyebrow" class="eyebrow">CAPÍTULO 1 · ESCENA 1.2</p><h2 id="game-title">El camino bajo los cerezos</h2></div>
+        <div class="sincerity-meter" aria-label="Puntuación de sinceridad sobre 20">
+          <span>Sinceridad</span><strong id="sincerity-value">0</strong>
+          <span class="meter-track"><span id="sincerity-fill"></span></span>
+        </div>
+      </div>
+      <div id="playfield" class="playfield" aria-label="Escenario. Muévete para acercarte al otro personaje.">
+        <div class="field-sun"></div><div class="field-tree tree-left"></div><div class="field-tree tree-right"></div>
+        <img id="field-memory" class="field-memory" src="./assets/images (1).jpg" alt="">
+        <div class="field-ground"></div>
+        <span id="field-sign" class="field-sign">CAMINO<br>AL AULA</span>
+        <div id="companion" class="game-character companion-character" role="button" tabindex="0" aria-label="Chizuru Yoshida"><img class="character-art" src="./assets/Anime_-_Chizuru.webp" alt=""></div>
+        <div id="friend" class="game-character friend-character" role="button" tabindex="0" aria-label="Tu compañero"><img class="character-art" src="./assets/images.jpg" data-fallback="./assets/ce2746afefa289210a09a4412149d437.webp" alt=""></div>
+        <div id="player" class="game-character player-character" aria-label="Tu personaje"><img class="character-art" src="./assets/Sawako.webp" data-fallback="./assets/d0f72c8f6cbc3c3fe3e52829d3856469.webp" alt=""></div>
+        <button id="field-clue" class="field-clue" type="button" aria-label="Inspeccionar la pista del escenario">
+          <span class="clue-icon" aria-hidden="true">▤</span>
+          <span id="clue-label">Cuaderno</span>
+        </button>
+        <div class="game-hint" id="game-hint">Acércate y pulsa INTERACTUAR</div>
+      </div>
+      <div class="dialogue-box" aria-live="polite">
+        <div class="dialogue-name" id="dialogue-name">Narración</div>
+        <p id="dialogue-text">El camino espera el primer paso.</p>
+      </div>
+      <div class="mobile-controls" aria-label="Controles del juego">
+        <div class="move-controls">
+          <button id="left-button" class="control-button" type="button" aria-label="Mover a la izquierda">←</button>
+          <button id="right-button" class="control-button" type="button" aria-label="Mover a la derecha">→</button>
+        </div>
+        <button id="action-button" class="button button-action" type="button">Interactuar</button>
+      </div>
+      <p class="desktop-hint">← → para moverte · Espacio o Enter para interactuar</p>
+    </section>
+
+    <section id="choice-screen" class="screen choice-screen hidden" aria-labelledby="choice-title">
+      <div class="choice-scene">
+        <p id="choice-eyebrow" class="eyebrow">CAPÍTULO 1 · ESCENA 1.3</p>
+        <h2 id="choice-title">¿Qué le dices?</h2>
+        <p id="choice-prompt" class="choice-prompt">Elige con el corazón; cada respuesta deja una impresión.</p>
+        <div id="choice-options" class="choice-options"></div>
+        <p class="sincerity-tip">Tus respuestas suman puntos de sinceridad. No hay respuestas perfectas: habla con honestidad.</p>
+      </div>
+    </section>
+
+    <section id="petal-screen" class="screen petal-screen hidden" aria-labelledby="petal-title">
+      <div class="minigame-heading">
+        <p id="petal-eyebrow" class="eyebrow">CAPÍTULO 1 · RETO DE SAKURA</p><h2 id="petal-title">Atrapa los pétalos</h2>
+        <p id="petal-instructions">Toca tantos pétalos como puedas antes de que acabe el tiempo.</p>
+      </div>
+      <div id="petal-field" class="petal-field">
+        <div class="petal-score">Atrapados <strong id="petal-score">0</strong></div>
+        <div class="petal-timer">Tiempo <strong id="petal-timer">15</strong></div>
+        <p class="petal-ready">¡Listos, a tocar!</p>
+      </div>
+      <p class="small-note">También puedes usar el ratón o tocar la pantalla.</p>
+    </section>
+
+    <section id="challenge-screen" class="screen challenge-screen hidden" aria-labelledby="challenge-title">
+      <div class="challenge-card">
+        <p id="challenge-eyebrow" class="eyebrow">CAPÍTULO 4 · RETO RÁPIDO</p>
+        <h2 id="challenge-title">Un pequeño paso</h2>
+        <p id="challenge-instructions">Toca la flor cinco veces antes de que termine el tiempo.</p>
+        <div class="challenge-status">Toques <strong id="challenge-score">0</strong><span>·</span> Tiempo <strong id="challenge-timer">8</strong></div>
+        <button id="challenge-tap" class="challenge-tap" type="button">✿ <span>Toca aquí</span></button>
+        <button id="challenge-continue" class="button button-primary hidden" type="button">Continuar <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section id="ending-screen" class="screen ending-screen hidden" aria-labelledby="ending-title">
+      <div class="ending-copy">
+        <p class="eyebrow">CAPÍTULO 5 · ESCENA 5.2 · CIERRE</p>
+        <h2 id="ending-title">Una carta para guardar</h2>
+        <p id="ending-message">Desde aquel saludo, Sawako ha descubierto que puede ser escuchada, acompañada y comprendida.</p>
+        <label class="dedication-label" for="dedication-input">Personaliza la dedicatoria de la carta</label>
+        <textarea id="dedication-input" rows="3" maxlength="180" placeholder="Escribe aquí tu dedicatoria..."></textarea>
+        <div class="letter-actions">
+          <button id="save-letter" class="button button-primary" type="button">Guardar dedicatoria</button>
+          <button id="replay-button" class="text-button" type="button">Volver a jugar desde el capítulo 1</button>
+        </div>
+        <p id="save-status" class="save-status" aria-live="polite"></p>
+      </div>
+      <button id="letter" class="letter" type="button" aria-expanded="false" aria-label="Abrir la carta">
+        <span class="letter-back"></span>
+        <span class="letter-paper">
+          <span class="letter-greeting">Para ti,</span>
+          <span id="letter-dedication" class="letter-dedication">Que esta primavera te regale nuevos comienzos.</span>
+          <span class="letter-signature">— Con cariño</span>
+        </span>
+        <span class="letter-front"><span class="letter-seal">✿</span><span>Toca para abrir</span></span>
+      </button>
+    </section>
+
+    <footer class="footer-note">Kimi ni Todoke · Una historia de encuentros, amistad y nuevos comienzos</footer>
+  </main>
+  <script src="./game.js" defer></script>
+</body>
+</html>
